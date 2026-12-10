@@ -91,3 +91,4 @@ dialog img{display:block;max-width:94vw;max-height:90vh;width:auto;height:auto;b
 .disc a:hover .m::after{border-color:var(--accent)}
 .footer a:hover,footer a:hover{color:var(--accent)}
 @media (prefers-reduced-motion:reduce){.f:hover,.links a:hover,.clients li:hover{transform:none}}
+@media (min-width:961px){.mas.vm.bt{column-width:260px}}
