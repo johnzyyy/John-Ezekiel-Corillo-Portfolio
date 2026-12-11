@@ -91,4 +91,5 @@ dialog img{display:block;max-width:94vw;max-height:90vh;width:auto;height:auto;b
 .disc a:hover .m::after{border-color:var(--accent)}
 .footer a:hover,footer a:hover{color:var(--accent)}
 @media (prefers-reduced-motion:reduce){.f:hover,.links a:hover,.clients li:hover{transform:none}}
-@media (min-width:961px){.mas.vm.bt{column-width:260px}}
+@media (min-width:961px){.mas.vm.bt{columns:auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem;align-items:start}.mas.vm.bt .f{margin:0}}
+@media (min-width:1100px){.mas.vm.bt{grid-template-columns:repeat(5,1fr)}}
